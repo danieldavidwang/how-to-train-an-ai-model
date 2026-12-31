@@ -9,7 +9,7 @@ I started [this series](https://danieldwang.me/blog/) because I wanted to follow
 
 **By the end of this series, I hope you'll have built a language model you understand well enough to explain, modify and train yourself.**
 
-This is the programming companion to [my website](https://danieldwang.me/). We'll start with a tokenizer, keep the code we write and gradually build a small language model around it. Eventually, we'll give it a few words and ask it to generate its first sentence.
+This is the programming companion to [my website](https://danieldwang.me/). We'll start with a tokenizer, keep the code we write and gradually build a small language model around it. The first function you'll write is a decoder. Eventually, we'll give our model a few words and use that very function to turn its predictions into its first sentence.
 
 ## Where should I start?
 
@@ -20,7 +20,7 @@ If you've written a few Python functions and used lists and dictionaries, you're
 | 1 | [What is an AI model?](https://danieldwang.me/blog/how-to-train-an-ai-model/) | Article and questions |
 | 2 | [Where does the training data come from?](https://danieldwang.me/blog/how-to-train-an-ai-model-part-2/) | Article and questions |
 | 3 | [How do we decide what a model should learn from?](https://danieldwang.me/blog/how-to-train-an-ai-model-part-3/) | Article and questions |
-| 4 | How does a language model read text? | [Build your own tokenizer](exercises/04-tokenization/README.md) |
+| 4 | How does a language model read text? | [Build your own tokenizer](https://github.com/danieldavidwang/how-to-train-an-ai-model/blob/part-04-starter/exercises/04-tokenization/README.md) |
 | 5 | What goes in an embedding? | Planned |
 
 The [roadmap](ROADMAP.md) shows how I expect the pieces to fit together. Part 4 is our first programming exercise. Allow about 45–90 minutes. The experiments can wait until you've got a working tokenizer.
