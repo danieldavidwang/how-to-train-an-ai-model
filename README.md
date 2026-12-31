@@ -1,5 +1,8 @@
 # How to Train an AI Model
 
+> **Reference solution · Part 4**
+> [Open the starter first](https://github.com/danieldavidwang/how-to-train-an-ai-model/tree/part-04-starter) or compare [my tokenizer](model/tokenizer.py) and [the worked experiments](exercises/04-tokenization/solutions.md). From this checkout, run `python3 -m tests` to verify the reference.
+
 If I ask you to finish the sentence *The capital of France is*, you can probably do it without much thought. If I give you a laptop and ask you to teach a computer to do the same thing, where would you start?
 
 I started [this series](https://danieldwang.me/blog/) because I wanted to follow a piece of text all the way from a webpage to a prediction. At some point, reading about it stopped being enough for me. I wanted to build the pieces myself.
