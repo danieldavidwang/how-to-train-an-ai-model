@@ -24,7 +24,11 @@ The [roadmap](ROADMAP.md) shows how I expect the pieces to fit together. Part 4 
 
 ## Set up your copy
 
-You'll need Git and Python 3.9 or later. Part 4 uses only the Python standard library. On Windows, you can use `py -3` wherever I use `python3`.
+You'll need Python 3.9 or later. Part 4 uses only the Python standard library. On Windows, you can use `py -3` wherever I use `python3`.
+
+**Want to try it in one file?** Open [part4_starter.py](exercises/04-tokenization/part4_starter.py) and choose **Download raw file** on GitHub. In the folder where you saved it, run `python3 part4_starter.py`. Follow the [four stages](exercises/04-tokenization/README.md) in that file and run it again after each change. The built-in checks stop at the first function you still need to write. For the experiments, import your functions from `part4_starter`. You can copy the four finished functions into `model/tokenizer.py` when you're ready.
+
+**Want to keep building across chapters?** Use Git to keep your copy and run the full test suite.
 
 If you'd like to keep your work on GitHub, [fork the repository](https://github.com/danieldavidwang/how-to-train-an-ai-model/fork) and substitute your fork's URL in the clone command. Otherwise, a local clone is all you need.
 

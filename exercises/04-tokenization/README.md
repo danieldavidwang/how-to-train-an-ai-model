@@ -4,7 +4,9 @@ Can you write a program that takes a word it has never seen, turns it into a lis
 
 We'll build a byte-level byte pair encoding (BPE) tokenizer using four functions. By the end, you'll have two things you can save, a **vocabulary** mapping IDs to bytes and a list of **rules** in the order we learnt them. We'll use those IDs to look up embeddings in a later chapter.
 
-**Allow 45–90 minutes.** You'll need Python 3.9 or later and some familiarity with functions, loops, lists, tuples and dictionaries. [Set up a working copy](../../README.md#set-up-your-copy) and open [model/tokenizer.py](../../model/tokenizer.py). Run every command below from the repository root.
+**Allow 45–90 minutes.** You'll need Python 3.9 or later and some familiarity with functions, loops, lists, tuples and dictionaries. [Set up a working copy](../../README.md#set-up-your-copy) and open [model/tokenizer.py](../../model/tokenizer.py). Run the repository commands below from the repository root.
+
+If you're using [the single file](part4_starter.py), edit it in the folder where you saved it. Use `python3 part4_starter.py` for every stage in place of the repository commands. In the examples and experiments, replace `from model.tokenizer import` with `from part4_starter import`.
 
 Try each example on paper, replace the relevant `raise` line with your own code and run its check. The [hints](hints.md) open one at a time. Keep the [tests](../../tests/test_tokenizer.py) as they are.
 
